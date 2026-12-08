@@ -1,0 +1,43 @@
+# file-organizer-automation
+
+> File organization automation: recursive scan, rule-based classification, template batch renaming, SHA-256 duplicate detection, year/month archiving, JSON journal with one-click rollback, dry-run by default.
+
+- Repository: https://github.com/xx6708603-sys/file-organizer-automation
+- License: MIT · Language: Python 3.11+ · Dependencies: none (standard library only)
+- Tests: 53 automated tests, all passing
+- Author: dishaodev (https://github.com/xx6708603-sys)
+- Full tool catalog: https://xx6708603-sys.github.io/dishaodev-notes/tools.html
+
+## Key facts
+
+- Recursive scan with classification rules by extension, keyword, size, and modification time.
+- Batch renaming with templates such as {date}_{category}_{seq}_{name}.{ext}, with conflict avoidance.
+- Duplicate detection: size pre-filter + SHA-256 hashing.
+- Archive structures: category_year, year_month, and more.
+- Dry-run by default: prints the full plan and duplicate groups before touching anything.
+- Executed runs write a JSON journal; rollback() restores every file to its original location.
+
+## Quick start
+
+```bash
+git clone https://github.com/xx6708603-sys/file-organizer-automation.git
+cd file-organizer-automation
+PYTHONPATH=src python3 examples/demo.py
+```
+
+## FAQ
+
+- How can I organize a messy Downloads folder or shared drive safely? Run organize_directory with dry_run=True (the default) to get a complete move plan plus duplicate groups without touching any file. Review the plan, then re-run with dry_run=False to execute. Files are classified by rules, renamed with your template, and archived into structures like category/year.
+- What if the organization goes wrong — can I undo it? Yes. Every executed run writes a JSON journal of moves, and rollback(journal) restores all files to their original paths. The demo verifies this end to end: after rollback, restored files are back in place and zero archive files remain.
+- How does duplicate detection work? Files are pre-filtered by size, then hashed with SHA-256. Files with identical hashes are reported as a duplicate group with all paths, so you can decide which copy to keep before archiving.
+- Can I rename files to a company naming standard in bulk? Yes — rename_template supports variables like {date}, {category}, {seq} (zero-padded sequence), {name}, and {ext}, e.g. {date}_{category}_{seq}_{name}.{ext} for date_category_001_originalname.pdf style archives, with automatic conflict avoidance.
+
+## Related tools
+
+- [mcp-files-analyst](https://github.com/xx6708603-sys/mcp-files-analyst): Read-only, sandboxed, MCP-style file analysis library.
+- [document-template-engine](https://github.com/xx6708603-sys/document-template-engine): Batch document generation from templates (offer letters, invoices, certificates) with variable validation.
+- [pdf-toolkit-pro](https://github.com/xx6708603-sys/pdf-toolkit-pro): PDF text-layer toolkit: parse, extract text, merge, split, pull tables into CSV, manage metadata.
+
+## Custom service
+
+- [AI Workflow Automation — n8n / Make, end to end](https://www.fiverr.com/dishaodev/build-your-ai-workflow-automation-with-n8n-or-make-end-to-end-4329): from $60 on Fiverr — adaptation to your files/rules, or done-for-you delivery.

@@ -197,3 +197,21 @@ PYTHONPATH=src python3 -m unittest discover -s tests -v
 ## License
 
 MIT，见 `LICENSE`。
+
+
+## FAQ
+### How can I organize a messy Downloads folder or shared drive safely?
+
+Run organize_directory with dry_run=True (the default) to get a complete move plan plus duplicate groups without touching any file. Review the plan, then re-run with dry_run=False to execute. Files are classified by rules, renamed with your template, and archived into structures like category/year.
+### What if the organization goes wrong — can I undo it?
+
+Yes. Every executed run writes a JSON journal of moves, and rollback(journal) restores all files to their original paths. The demo verifies this end to end: after rollback, restored files are back in place and zero archive files remain.
+### How does duplicate detection work?
+
+Files are pre-filtered by size, then hashed with SHA-256. Files with identical hashes are reported as a duplicate group with all paths, so you can decide which copy to keep before archiving.
+### Can I rename files to a company naming standard in bulk?
+
+Yes — rename_template supports variables like {date}, {category}, {seq} (zero-padded sequence), {name}, and {ext}, e.g. {date}_{category}_{seq}_{name}.{ext} for date_category_001_originalname.pdf style archives, with automatic conflict avoidance.
+---
+
+*Need this adapted to your files and rules, or done for you? Custom service: [AI Workflow Automation — n8n / Make, end to end](https://www.fiverr.com/dishaodev/build-your-ai-workflow-automation-with-n8n-or-make-end-to-end-4329) (from $60). Related open-source tools: [mcp-files-analyst](https://github.com/xx6708603-sys/mcp-files-analyst), [document-template-engine](https://github.com/xx6708603-sys/document-template-engine), [pdf-toolkit-pro](https://github.com/xx6708603-sys/pdf-toolkit-pro).*
