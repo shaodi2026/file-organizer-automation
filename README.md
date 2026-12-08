@@ -1,5 +1,7 @@
 # file-organizer-automation
 
+[![Tests](https://github.com/xx6708603-sys/file-organizer-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/xx6708603-sys/file-organizer-automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+
 零依赖 Python 3.11+ 文件整理自动化工具，面向办公大批量文件整理场景：
 递归扫描、按规则分类、模板批量重命名、重复文件检测、按年/月或分类/年
 归档，所有移动操作写入 JSON 日志并可一键回滚。默认 dry-run，只出计划
