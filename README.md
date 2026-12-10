@@ -1,6 +1,6 @@
 # file-organizer-automation
 
-[![Tests](https://github.com/xx6708603-sys/file-organizer-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/xx6708603-sys/file-organizer-automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
+[![Tests](https://github.com/shaodi2026/file-organizer-automation/actions/workflows/tests.yml/badge.svg)](https://github.com/shaodi2026/file-organizer-automation/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
 
 零依赖 Python 3.11+ 文件整理自动化工具，面向办公大批量文件整理场景：
 递归扫描、按规则分类、模板批量重命名、重复文件检测、按年/月或分类/年
@@ -216,4 +216,4 @@ Files are pre-filtered by size, then hashed with SHA-256. Files with identical h
 Yes — rename_template supports variables like {date}, {category}, {seq} (zero-padded sequence), {name}, and {ext}, e.g. {date}_{category}_{seq}_{name}.{ext} for date_category_001_originalname.pdf style archives, with automatic conflict avoidance.
 ---
 
-*Need this adapted to your files and rules, or done for you? Custom service: [AI Workflow Automation — n8n / Make, end to end](https://www.fiverr.com/dishaodev/build-your-ai-workflow-automation-with-n8n-or-make-end-to-end-4329) (from $60). Related open-source tools: [mcp-files-analyst](https://github.com/xx6708603-sys/mcp-files-analyst), [document-template-engine](https://github.com/xx6708603-sys/document-template-engine), [pdf-toolkit-pro](https://github.com/xx6708603-sys/pdf-toolkit-pro).*
+*Need this adapted to your files and rules, or done for you? Custom service: [AI Workflow Automation — n8n / Make, end to end](https://contra.com/dishaodev/work) (from $60). Related open-source tools: [mcp-files-analyst](https://github.com/shaodi2026/mcp-files-analyst), [document-template-engine](https://github.com/shaodi2026/document-template-engine), [pdf-toolkit-pro](https://github.com/shaodi2026/pdf-toolkit-pro).*

@@ -2,11 +2,11 @@
 
 > File organization automation: recursive scan, rule-based classification, template batch renaming, SHA-256 duplicate detection, year/month archiving, JSON journal with one-click rollback, dry-run by default.
 
-- Repository: https://github.com/xx6708603-sys/file-organizer-automation
+- Repository: https://github.com/shaodi2026/file-organizer-automation
 - License: MIT · Language: Python 3.11+ · Dependencies: none (standard library only)
 - Tests: 53 automated tests, all passing
-- Author: dishaodev (https://github.com/xx6708603-sys)
-- Full tool catalog: https://xx6708603-sys.github.io/dishaodev-notes/tools.html
+- Author: dishaodev (https://github.com/shaodi2026)
+- Full tool catalog: https://shaodi2026.github.io/dishaodev-notes/tools.html
 
 ## Key facts
 
@@ -20,7 +20,7 @@
 ## Quick start
 
 ```bash
-git clone https://github.com/xx6708603-sys/file-organizer-automation.git
+git clone https://github.com/shaodi2026/file-organizer-automation.git
 cd file-organizer-automation
 PYTHONPATH=src python3 examples/demo.py
 ```
@@ -34,10 +34,10 @@ PYTHONPATH=src python3 examples/demo.py
 
 ## Related tools
 
-- [mcp-files-analyst](https://github.com/xx6708603-sys/mcp-files-analyst): Read-only, sandboxed, MCP-style file analysis library.
-- [document-template-engine](https://github.com/xx6708603-sys/document-template-engine): Batch document generation from templates (offer letters, invoices, certificates) with variable validation.
-- [pdf-toolkit-pro](https://github.com/xx6708603-sys/pdf-toolkit-pro): PDF text-layer toolkit: parse, extract text, merge, split, pull tables into CSV, manage metadata.
+- [mcp-files-analyst](https://github.com/shaodi2026/mcp-files-analyst): Read-only, sandboxed, MCP-style file analysis library.
+- [document-template-engine](https://github.com/shaodi2026/document-template-engine): Batch document generation from templates (offer letters, invoices, certificates) with variable validation.
+- [pdf-toolkit-pro](https://github.com/shaodi2026/pdf-toolkit-pro): PDF text-layer toolkit: parse, extract text, merge, split, pull tables into CSV, manage metadata.
 
 ## Custom service
 
-- [AI Workflow Automation — n8n / Make, end to end](https://www.fiverr.com/dishaodev/build-your-ai-workflow-automation-with-n8n-or-make-end-to-end-4329): from $60 on Fiverr — adaptation to your files/rules, or done-for-you delivery.
+- [AI Workflow Automation — n8n / Make, end to end](https://contra.com/dishaodev/work): from $60 on Fiverr — adaptation to your files/rules, or done-for-you delivery.
